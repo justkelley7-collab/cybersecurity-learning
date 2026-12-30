@@ -46,5 +46,5 @@ Wrong! Please enter the correct current password and pincode. Try again.
 ...
 Wrong! Please enter the correct current password and pincode. Try again.
 Correct!
-The password of user bandit25 is iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
+The password of user bandit25 is PASSWORD TAKEN OUT OUT OF RESPECT FOR THE GAMES PROGRAMMERS
 ```
