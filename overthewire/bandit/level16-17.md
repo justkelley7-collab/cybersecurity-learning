@@ -177,7 +177,7 @@ read R BLOCK
 kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx
 KEYUPDATE
 ^C
-**bandit16@bandit:~$** echo 'kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx' | openssl s_client -quiet -connect localhost:31790
+**bandit16@bandit:~$** echo 'PASSWORD TAKEN OUT OUT OF RESPECT FOR THE GAMES PROGRAMMERS' | openssl s_client -quiet -connect localhost:31790
 Can't use SSL_get_servername
 depth=0 CN = SnakeOil
 verify error:num=18:self-signed certificate
