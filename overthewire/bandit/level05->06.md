@@ -8,6 +8,6 @@ maybehere02  maybehere05  maybehere08  maybehere11  maybehere14  maybehere17
 **bandit5@bandit:~/inhere$** find . -size 1033c ! -executable
 ./maybehere07/.file2
 **bandit5@bandit:~/inhere$** cat ./maybehere07/.file2
-HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+
 ```
 
