@@ -73,7 +73,7 @@ data5.tar  data6.tar  data8.tar  data9  data.txt
 **bandit12@bandit:/tmp/tidnab$** file data9
 data9: ASCII text
 **bandit12@bandit:/tmp/tidnab$** cat data9
-The password is FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
+The password is PASSWORD TAKEN OUT OUT OF RESPECT FOR THE GAMES PROGRAMMERS
 **bandit12@bandit:/tmp/tidnab$** 
 ```
 
