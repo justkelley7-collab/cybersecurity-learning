@@ -14,5 +14,5 @@ eNL�*�L�"5+�<Ke���M��3���#�w$jEs�▒����G�
 ========== the
 ========== password
 f\Z'========== is
-========== FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
+========== PASSWORD TAKEN OUT OUT OF RESPECT FOR THE GAMES PROGRAMMERS
 ```
